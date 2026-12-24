@@ -217,4 +217,4 @@ const draw=()=>{const t=text();$('out').textContent=t;$('st').textContent='';for
 $('brief').addEventListener('input',draw);$('brief').addEventListener('change',draw);draw();
 $('brief').onsubmit=async e=>{e.preventDefault();try{await navigator.clipboard.writeText(text());$('st').textContent='Pesan tersalin.'}catch{getSelection().selectAllChildren($('out'));$('st').textContent='Pesan sudah diblok, tinggal salin.'}};
 }</script>
-</body></html>
+<script src="magnet.js" defer></script></body></html>
