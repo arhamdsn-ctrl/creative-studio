@@ -4,4 +4,4 @@ Website portofolio Creative Studio: https://arhamdsn-ctrl.github.io/creative-stu
 
 Seluruh isi website ada di `index.html`. Untuk mengganti kontak, cari `const KONTAK` di bagian bawah file.
 
-Studi kasus ada di `karya/siklus/`, `karya/agriwise/`, dan `karya/rimba-rasa/`, gambarnya di `karya/img/`.
+Studi kasus ada di `karya/siklus/`, `karya/agriwise/`, `karya/rimba-rasa/`, dan `karya/seraloka/`, gambarnya di `karya/img/`.
